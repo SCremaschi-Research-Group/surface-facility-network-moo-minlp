@@ -5,22 +5,6 @@
 
 This repository contains a Python/Pyomo model for surface-facility network design. It explores trade-offs among sand carryover, sand accumulation, and equipment cost, including erosion-related equipment replacement. The workflow includes a logarithmic transformation, domain scaling, and MILP-based reformulation approach for MINLP problems, and a DFO-based ε-generation workflow with MCDA analysis to solve the MOO problem.
 
-## Repository structure
-
-```text
-.
-├── README.md
-├── LICENSE
-└── src/
-    ├── main.py
-    ├── model_core.py
-    ├── constraint.py
-    ├── parameters_design.py
-    ├── parameters_reformulation.py
-    ├── parameters_well7.py
-    ├── var_store.py
-    └── epsilon_generator.py
-```
 
 ### Source files
 
