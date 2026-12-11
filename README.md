@@ -91,4 +91,4 @@ See [`LICENSE`](LICENSE) for license terms.
 
 ## Contact
 
-For questions or contributions, open a GitHub issue or contact **[maintainer/contact information]**.
+For questions or contributions, open a GitHub issue or contact Pooja Zen Santhamoorthy (maintainer) at poojazen15@gmail.com or Selen Cremaschi (principal investigator) at selen-cremaschi@auburn.edu.
