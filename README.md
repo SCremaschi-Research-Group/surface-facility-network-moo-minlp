@@ -1,10 +1,9 @@
 # Surface Facility Network Design — Multi-Objective MINLP
 
-> **Status:** Research code / template documentation. Review the assumptions, solver settings, and file paths for your environment before running optimization cases.
 
 ## Overview
 
-This repository contains a Python/Pyomo model for surface-facility network design. It explores trade-offs among sand carryover, sand accumulation, and equipment cost, including erosion-related equipment replacement. The workflow includes an ε-constraint formulation, an MILP-based reformulation/relaxation, and a derivative-free optimization (DFO) workflow with Pareto and MCDA analysis.
+This repository contains a Python/Pyomo model for surface-facility network design. It explores trade-offs among sand carryover, sand accumulation, and equipment cost, including erosion-related equipment replacement. The workflow includes a logarithmic transformation, domain scaling, and MILP-based reformulation approach for MINLP problems, and a DFO-based ε-generation workflow with MCDA analysis to solve the MOO problem.
 
 ## Repository structure
 
